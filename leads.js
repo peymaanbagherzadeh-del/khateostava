@@ -1,4 +1,4 @@
-const endpoint = "";
+const endpoint = "https://script.google.com/macros/s/AKfycbzb1IYg-QPntNUzgf4jdszdeA5mvCXODZVoWTJapJPwYqtrktes_7lYIWyo5cC9ZpjVGg/exec";
 const params=new URLSearchParams(location.search);
 const tracking={};
 for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']){
